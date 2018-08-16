@@ -1,0 +1,2 @@
+# Garbage Collection
+![](https://www.google.co.kr/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjFoPrO3_DcAhWL-mEKHQmPA9sQjRx6BAgBEAU&url=https%3A%2F%2Fmedium.com%2F%40heartsavior%2Fjava-performance-tuning-white-paper-%25EC%25A0%2595%25EB%25A6%25AC-1-the-java-heap-746d8f7e2ee4&psig=AOvVaw16v3dtMO5vun2i30hm8xxF&ust=1534480535507748)
