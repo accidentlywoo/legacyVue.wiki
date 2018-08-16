@@ -1,12 +1,21 @@
 # JavaScript
-- 기본적인 핵심 문법(거의 모든 프로그래밍 언어들이 비슷한 문법구조로 이루어 지는 부분들)
-> 숫자와 문자
-> 변수
-> 주석
-> 줄바꿈과 여백
-> 비교
-> 조건문
-> 반복문
-> 함수
-> 배열
-
+## [[JavaScript Basic]]
+## [[Functional Programing Language]]
+## [[Oriented Object Programing]]
+## [[Web Browser - Basic]]
+## [[BOM]]
+## [[DOM]]
+## [[Node]]
+## [[문서의 기하학적 특성]]
+## [[Event]]
+## [[Ajax / JSON]]
+## [[프로그램 실행절차]]
+## [[원시데이터형]]
+## [[함수의 역할과 함수의 모델링]]
+## [[함수의 정의 / 종류]]
+## [[Argument]]
+## [[Variable Scope]]
+## [[Hoisting]]
+## [[Closure]]
+## [[객체와 객체 멤버]]
+## [[Prototype]]
