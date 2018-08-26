@@ -58,3 +58,19 @@ redirect된 페이지 입니다.
 
 ## 생각해보기
  1. 리다이렉션의 장점과 단전에 대해서 알아봅시다.
+
+## 참고 자료
+[참고링크] Servlet Tutorial: sendRedirect method - javatpoint
+https://www.javatpoint.com/sendRedirect()-method
+[참고링크] HTTP 상태 코드
+https://developer.mozilla.org/ko/docs/Web/HTTP/Status
+[참고링크] HTTP 상태 코드
+[참고링크] HTTP Status Code
+http://ooz.co.kr/260
+[참고링크] Redirections in HTTP
+https://developer.mozilla.org/ko/docs/Web/HTTP/Redirections
+[참고링크] Redirections in HTTP
+[참고링크] URL Shortener and Link Management Platform
+https://bitly.com/
+[참고링크] Google URL Shortener
+https://goo.gl/
