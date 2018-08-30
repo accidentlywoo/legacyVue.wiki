@@ -189,8 +189,56 @@ import의 활용
 </html>`
 
 ### 코어 태그 : 흐름제어태그 - redirect
+![](https://cphinf.pstatic.net/mooc/20180130_170/1517293246119dFJ4F_PNG/2_6_2__redirect.PNG)
+### 실습 코드
+> jtl06.jsp
+redirect의 활용
+`<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+<%@ taglib prefix="c" uri="http://java.sun.com/jsp/jstl/core" %> 
+<c:redirect url="jstlRedirectPage.jsp"></c:redirect>`
 
+> jstlRedirectPage.jsp
+redirect의 활용
+`<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+<h1> redirect된 화면입니다.</h1>
+</body>
+</html>`
 
+### 코어 태그 : 기타태그 - out
+![](https://cphinf.pstatic.net/mooc/20180130_55/1517293404340WP4J3_PNG/2_6_2__out.PNG)
+
+## 코드실습
+> jstl07.jsp
+out의 활용
+`<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+<%@ taglib prefix="c" uri="http://java.sun.com/jsp/jstl/core" %>
+<%@ taglib prefix="fn" uri="http://java.sun.com/jsp/jstl/functions"%> 
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+<c:set var="t" value="<script type='text/javascript'>alert(1);</script>" />
+${t}
+<c:out value="${t}" escapeXml="true" />
+<c:out value="${t}" escapeXml="false" />
+</body>
+</html>`
+
+## 생각해보기
+ 1. JSTL의 태그는 XML 태그 문법을 사용합니다. 그래서 반드시 태그가 닫히거나 '/>'로 끝나야 합니다. JSP가 제공하는 문법 중 사용자 정의 태그하는 것을 통해 만들어졌기 때문입니다. 이번 시간엔 JSTL의 core태그에 대해서 살펴봤는데요. 그 외의 태그들에는 어떤게 있는지 찾아보고, 왜 그러한 태그가 필요한지 생각해보세요.
 
 
 
