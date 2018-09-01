@@ -32,3 +32,121 @@
        <artifactId>mysql-connector-java</artifactId>
        <version>5.1.45</version>
  </dependency>`
+
+### JDBC를 이용한 프로그래밍 방법
+ 1. import java.sql.*;
+ 2. 드라이버를 로드 한다.
+ 3. Connection 객체를 생성한다.
+ 4. Statement 객체를 생성 및 질의 수행
+ 5. SQL 문에 결과물이 있다면 ResultSet 객체를 생성한다.
+ 6. 모든 객체를 닫는다.
+![](https://cphinf.pstatic.net/mooc/20180201_49/1517475141729UGWfv_PNG/2_11_1_JDBC_.PNG)
+
+### JDBC 사용 - 단계 설명
+ 1. IMPORT
+ `import java.sql.*;`
+ 2. 드라이버 로드
+ `Class.forName( "com.mysql.jdbc.Driver" );`
+ 3. Connection 얻기
+ `String dburl  = "jdbc:mysql://localhost/dbName";
+
+Connection con =  DriverManager.getConnection ( dburl, ID, PWD );`
+ 소스코드 예제
+ `public static Connection getConnection() throws Exception{
+	String url = "jdbc:oracle:thin:@117.16.46.111:1521:xe";
+	String user = "smu";
+	String password = "smu";
+	Connection conn = null;
+	Class.forName("oracle.jdbc.driver.OracleDriver");
+	conn = DriverManager.getConnection(url, user, password);
+	return conn;
+}`
+ 4. Statement 생성 
+ `Statement stmt = con.createStatement();`
+ 5. 질의 수행
+ `ResultSet rs = stmt.executeQuery("select no from user" );
+
+참고
+stmt.execute(“query”);             //any SQL
+stmt.executeQuery(“query”);     //SELECT
+stmt.executeUpdate(“query”);   //INSERT, UPDATE, DELETE`
+ 6. ResultSet 으로 결과 받기
+ `ResultSet rs =  stmt.executeQuery( "select no from user" );
+while ( rs.next() )
+      System.out.println( rs.getInt( "no") );`
+ 7. Close
+ `rs.close();
+
+stmt.close();
+
+con.close();`
+ 8. 소스코드 예제
+ `public List<GuestBookVO> getGuestBookList(){
+		List<GuestBookVO> list = new ArrayList<>();
+		GuestBookVO vo = null;
+		Connection conn = null;
+		PreparedStatement ps = null;
+		ResultSet rs = null;
+		try{
+			conn = DBUtil.getConnection();
+			String sql = "select * from guestbook";
+			ps = conn.prepareStatement(sql);
+			rs = ps.executeQuery();
+			while(rs.next()){
+				vo = new GuestBookVO();
+				vo.setNo(rs.getInt(1));
+				vo.setId(rs.getString(2));
+				vo.setTitle(rs.getString(3));
+				vo.setConetnt(rs.getString(4));
+				vo.setRegDate(rs.getString(5));
+				list.add(vo);
+			}
+		}catch(Exception e){
+			e.printStackTrace();
+		}finally {
+			DBUtil.close(conn, ps, rs);
+		}		
+		return list;		
+	}`
+소스 코드 예제
+` public int addGuestBook(GuestBookVO vo){
+		int result = 0;
+		Connection conn = null;
+		PreparedStatement ps = null;
+		try{
+			conn = DBUtil.getConnection();
+			String sql = "insert into guestbook values("
+					+ "guestbook_seq.nextval,?,?,?,sysdate)";
+			ps = conn.prepareStatement(sql);
+			ps.setString(1, vo.getId());
+			ps.setString(2, vo.getTitle());
+			ps.setString(3, vo.getConetnt());
+			result = ps.executeUpdate();
+		}catch(Exception e){
+			e.printStackTrace();
+		}finally {
+			DBUtil.close(conn, ps);
+		}
+		
+		return result;
+	}`
+`public static void close(Connection conn, PreparedStatement ps){
+		if (ps != null) {
+			try {
+				ps.close();
+			} catch (SQLException e) {e.printStackTrace(); }
+		}
+		if (conn != null) {
+			try {
+				conn.close();
+			} catch (SQLException e) {e.printStackTrace();}
+		}
+	}`
+
+## 생각해보기
+ java.sql 패키지를 보면 대부분이 interface 로 되어 있는 것을 알 수 있습니다. 이를 실제로 구현하는 거은 DBMS 를 만든 회사입니다. java.sql외에 JAVA가 인테페이스만 대부분 제공하는 패키지는 또 어떤 것이 있을까요? 참고로 XML문서의 표준은 W3C에서 정합니다.
+
+
+
+
+
