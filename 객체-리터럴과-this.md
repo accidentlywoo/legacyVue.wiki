@@ -39,6 +39,15 @@ obj.setName("crong");
 const result = obj.getName();`
 ### this 좀 더 알아보기
 JavaScript에는 전역스크립트나 함수가 실행될 때 실행문맥(Execution context)이 생성됩니다.(참고로 실제 실행은 브라우저내에 stack이라는 메모리 공간에 올라가서 실행됩니다.) 모든 context에는 참조하고 있는 객체(thisBinding이라 함)가 존재하는데, 현재 context가 참조하고 있는 객체를 알 수 있습니다.
+`function get() {
+    return this;
+}
 
+get(); //window. 함수가 실행될때의 컨텍스트는 window를 참조한다.
+new get(); //object. new키워드를 쓰면 새로운 object context가 생성된다.`
 
+## 생각해보기
+ 1. Tab UI와 같은 UI요소 하나를 객체리터럴로 묶을 수 있습니다.
+ 2. 본인이 이전에 구현했던 코드를 보면서 어떻게 객체리터럴 형태로 변경할 수 있을지 고민해보세요.
+ 3. object literal pattern 키워드를 통해서 좀 더 다양한 예제를 찾아보세요.
 
