@@ -42,6 +42,5 @@
 ### [[Spring]]
 ### -핵심 기능 DI, AOP, MVC, RESTFul, JDBC, JPAm JMS
 ### [[Spring Boot]]
-### -스프링의 여러가지 프로젝트중 하나. 실행만 시키면 내장 서버에 배포되어 바로 뜬다. 기존에 설정하던 것들을 자동화.
-### -기능 
-내장서버:WAR파일을 배포할 필요 없이 내장된 Tomcat, Jetty, Undertow를 이용해 실행할 수 있다.
+
+
