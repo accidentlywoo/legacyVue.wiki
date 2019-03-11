@@ -34,3 +34,14 @@ XML 설정파일에서 지정하는 마이바티스의 핵심이 되는 설정�
 </configuration>
 ```
 좀 더 많은 XML 설정방법이 있지만 위 예제에서는 가장 핵심적인 부분만을 보여주고 있다. XML 가장 위부분에서는 XML 문서의 유효성체크를 위해 필요하다.environment엘리먼트는 트랜잭션 관리와 커넥션 풀링을 위한 환경적인 설정이나 나타낸다. mappers엘리먼트 SQL 코드와 매핑 정의를 가지는 XML 파일인 mapper의 목록을 지정한다.
+
+- XML을 사용하지 않고 SqlSessionFactory 빌드하기
+XML 보다 자바를 사용해서 직접 설정하길 원한다면 XML파일과 같은 모든 설정을 제공하는 Configuration 클래스를 사용하면 된다.
+```
+DataSource dataSource = BlogDataSourceFactory.getBlogDataSource();
+TransactionFactory transactionFactory = new JdbcTransactionFactory();
+Environment environment = new Environment("development", transactionFactory, dataSource);
+Configuration configuration = new Configuration(environment);
+configuration.addMapper(BlogMapper.class);
+SqlSessionFactory sqlSessionFactory = new SqlSessionFactoryBuilder().build(configuration);
+```
