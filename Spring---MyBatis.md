@@ -14,4 +14,23 @@ String resource = "org/mybatis/example/mybatis-config.xml";
 InputStream inputStream = Resources.getResourceAsStream(resource);
 SqlSessionFactory sqlSessionFactory = new SqlSessionFactoryBuilder().build(inputStream);
 ```
-
+XML 설정파일에서 지정하는 마이바티스의 핵심이 되는 설정은 트랜잭션을 제어하기 위한 TransactionManager과 함께 데이터베이스 Connection 인스턴스를 가져오기 위한 DataSource를 포함한다.
+```
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE configuration PUBLIC "-//myBatis.org//DTD Config 3.0//EN" "http://mybatis.org/dtd/mybatis-3-config.dtd">
+<configuration>
+ <environments default="development">
+  <transactionManager type="JDBC" />
+  <dataSource type="POOLED">
+   <property name="driver" value="${driver}" />
+   <property name="url" value="${url}" />
+   <property name="username" value="${username}" />
+   <property name="password" value="${password}" />
+  </dataSource>
+ </environments>
+ <mappers>
+   <mapper resource="org/mybatis/example/BlogMapper.xml" />
+ </mappers>
+</configuration>
+```
+좀 더 많은 XML 설정방법이 있지만 위 예제에서는 가장 핵심적인 부분만을 보여주고 있다. XML 가장 위부분에서는 XML 문서의 유효성체크를 위해 필요하다.environment엘리먼트는 트랜잭션 관리와 커넥션 풀링을 위한 환경적인 설정이나 나타낸다. mappers엘리먼트 SQL 코드와 매핑 정의를 가지는 XML 파일인 mapper의 목록을 지정한다.
