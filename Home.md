@@ -43,4 +43,4 @@
 ### -핵심 기능 DI, AOP, MVC, RESTFul, JDBC, JPAm JMS
 ### [[Spring Boot]]
 
-### [[Google Cloud - Kubernets Engine + Container&Docker]]
+### [[Google Cloud - Kubernets Engine]]
