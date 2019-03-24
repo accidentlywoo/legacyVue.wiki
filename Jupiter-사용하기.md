@@ -27,3 +27,9 @@
 - Markdown : 일종의 마크업 언어, 엔하위키나 텀블러에서 사용 중
 - Raw NBCover : IPython 노트북 날 코딩
 - Heading : <html> 의 <head> 태그와 유사한 기능
+
+### Numpy 기초 사용법
+- 스칼라 / 벡터 / 행렬
+- 스칼라는 number Scalar : 24
+- 벡터(vector)는 숫자들의 list Vector [2, -8, 7](row or colimn]
+- 행렬(matrix)는 숫자들의 array(rows, colums) Matrix (row(s) X colum(s))
