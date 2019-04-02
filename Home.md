@@ -41,7 +41,7 @@
 
 ### [[머신러닝과 딥러닝 BASIC]]
 ### [[논문으로 짚어보는 딥러닝의 맥]]
-### [[영상처리 Computer Vision]]
+### [[영상처리 Computer Vision & Graphics]]
 
 ### [[Java Basic]]
 ### [[Spring]]
