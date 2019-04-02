@@ -30,7 +30,7 @@
 
 ***
 
-### 2019 하반기
+### 2019 상반기
 ### Back To The Basic! Slow Steady
 
 ### [[Python Basic, DataStructor]]
@@ -38,6 +38,10 @@
 ### [[Python DataBase]]
 ### [[Python Data-Searching-Handling, Visualization]]
 ### [[Python DataScience]]
+
+### [[머신러닝과 딥러닝 BASIC]]
+### [[논문으로 짚어보는 딥러닝의 맥]]
+### [[영상처리 Computer Vision]]
 
 ### [[Java Basic]]
 ### [[Spring]]
