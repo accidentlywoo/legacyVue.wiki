@@ -33,6 +33,36 @@ class 자동차 {
   엔진 v5 = new 엔진();
 }
 ```
+자동차 인스턴스 --인스턴스 생성 후 사용--> 엔진 인스턴스
+
+- Spring 에서 DI가 적용된 예
+ 엔진 type의 v5변수에 아직 인스턴스가 할당되지 않았다.
+컨테이너가 v5변수에 인스턴스를 할당해주게 된다.
+```
+@Component
+class 엔진{
+}
+
+@Component
+class 자동차{
+  @Autowired
+  엔진 v5;
+}
+```
+자동차 인스턴스 --사용--> 엔진 인스턴스--주입[IoC 컨테이너]-->자동차 인스턴스
+
+### Spring 에서 제공하는 IoC/DI 컨테이너
+- BeanFactory : IoC/DI에 대한 기본 기능을 가지고 있다.
+- ApplicationContext : BeanFactory의 모든 기능을 포함하며, 일반적으로 BeanFactory보다 추천된다. 트랜잭션처리, AOP등에 대한 처리를 할 수 있다. BeanPostProcessor, BeanFactoryPostProcessor등을 자동으로 등록하고, 국제화 처리, 어플리케이션 이벤트 등을 처리할 수 있다.
+- BeanPostProcessor : 컨테이너의 기본로직을 오버라이딩하여 인스턴스화와 의존성 처리 로직 등을 개발자가 원하는대로 구현할 수 있도록 한다.
+- BeanFactoryPostProcessor : 설정된 메타 데이터를 커스터마이징 할 수 있다.
+
+
+
+
+
+
+
 
 
 
