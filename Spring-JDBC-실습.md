@@ -22,7 +22,7 @@
  - 필드와 getter,setter를 가진다. 추가적으로 toString(),equals(),hashCode()등의 Object 메소드를 오버라이딩 할 수 있습니다.
 
 ### DTO의 예
-`public class ActorDTO {
+```public class ActorDTO {
     private Long id;
     private String firstName;
     private String lastName;
@@ -36,7 +36,7 @@
         return this.id;
     }
     // ......
-}`
+}```
 
 ### DAO란?
  - DAO란 Data Access Object의 약자로 데이터를 조회하거나 조작하는 기능을 전담하도록 만든 객체입니다.
