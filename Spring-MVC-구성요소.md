@@ -68,3 +68,9 @@ org.springframework.web.servlet.ViewResolver
 -- DispatcherServlet 내부 동작흐름 상세 - 뷰 렌더링 과정 --
 ![](https://cphinf.pstatic.net/mooc/20180219_296/1519004150778ofOPV_PNG/8.png)
 -- DispatcherServlet 내부 동작흐름 상세 - 요청 처리 종료
+
+### 생각해보기
+1. DispatcherServlet은 요청을 받은 후, 요청을 처리하기 위해서 여러가지 작업을 수행하고 있다.
+2. 개발자는 DispatcherServlet이 어떤 방식으로 동작하는지 이해한다면 좀 더 잘 Spring MVC를 사용할 수 있다.
+3. Spring 외에 다른 프레임워크를 학습할 때에도, 해당 프레임워크의 동작원리를 이해하는 것은 굉장히 중요하다.
+4. 어떻게 하면, 다른 사람이 만든 라이브러리나 프레임워크를 좀 더 잘 이해할 수 있을지 고민해보자.
