@@ -17,7 +17,7 @@
 
 ### Tensor Ranks(차원), Shapes(요소 갯수), and Types
 - Rank 
-       : 0 - Scalar ex) s = 483, 1 - Vector  ex) v = [1.1, 2.2, 3.3]
+       : 0 - Scalar ex) s = 483, 1 - Vector  ex) v = \[1.1, 2.2, 3.3\]
        : 2 - Matrix  ex) m = [[1,2,3],[4,5,6],[7,8,9]]
        : 3 - 3-Tensor , n - n-Tensor ...
 - Shapes 
