@@ -80,7 +80,7 @@
  - java.util.Map
  - org.springframework.ui.Model
  - org.springframework.ui.ModelMap
- - org.springframework.web.multipart.MultipartFile
+ - org.springframework.web.multipart.MultipartFile :\
  - javax.servlet.http.Part
  - org.springframework.web.servlet.mvc.support.RedirectAttributes
  - org.springframework.validation.Errors
@@ -89,6 +89,41 @@
  - org.springframework.web.util.UriComponentsBuilder
  - org.springframework.http.HttpEntity<?>
  - Command 또는 Form 객체
+
+### Spring MVC가 지원하는 메소드 인수 애노테이션
+ - @RequestParam
+ - @RequestHeader
+ - @RequestBody
+ - @RequestPart
+ - @ModelAttribute
+ - @PathVariable
+ - @CookieValue
+
+### @RequestParam
+ - Mapping 된 메소드의 Argument에 붙일 수 있는 어노테이션
+ - @RequestParam의 name에는 http parameter의 name과 맵필
+ - @RequestParam의 required는 필수인지 아닌지 판단.
+
+### @Pathvariable
+ - @RequestMapping의 path에 변수명을 입력받기 위한 place holder가 필요함
+ - place holder의 이름과 PathVariable의 name 값과 같으면 mapping됨
+ - required 속성은 default true임
+
+### @RequestHeader
+ - 요청 정보의 헤더 정보를 읽어들 일 때 사용
+ - @RequestHeader(name="헤더명") String 변수명
+
+### Spring MVC가 지원하는 메소드 리턴 값
+ - org.springframework.web.servlet.ModelAndView
+ - org.springframework.ui.Model
+ - java.util.Map
+ - org.springframework.ui.ModelMap
+ - org.springframework.web.servlet.View
+ - java.lang.String
+ - java.lang.Void
+ - org.springframework.http.HttpEntity<?>
+ - org.springframework.http.ResponseEntity<?>
+ - 기타 리턴 타입
 
 
 
