@@ -46,3 +46,21 @@
 ### Controller(Handler) 클래스 작성하기
  - @Controller 애노테이션을 클래스 위에 붙인다.
  - 매핑을 위해 @RequestMapping 애노테이션을 클래스나 메소드에서 사용한다.
+
+### @RequestMapping
+ - Http 요청과 이를 다루기 위한 Controller 의 메소드를 연결하는 어노테이션
+ - Http Method 와 연결하는 방법
+   : @RequestMapping(value="/users", method=RequestMethod.POST)
+   : From Spring 4.3 version (@GetMapping, @PostMapping, @PutMapping, @DeleteMapping, PatchMapping)
+ - Http 특정 해더와 연결하는 방법
+   : @RequestMapping(methid = RequestMethod.GET, headers = "content-type=application/json")
+ - Http Parameter 와 연결하는 방법
+   : @RequestMapping(method = RequestMethod.GET, headers = "content-type=application/json")
+ - Content-Type Header와 연결하는 방법
+   : @RequestMapping(method = RequestMethod.GET, consumes = "application/json")
+ - Accept Header 와 연결하는 방법
+   : @RequestMapping(method = RequestMethod.GET, produces = "application/json")
+
+
+
+
