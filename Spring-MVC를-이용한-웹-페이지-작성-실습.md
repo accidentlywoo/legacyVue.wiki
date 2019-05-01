@@ -61,6 +61,34 @@
  - Accept Header 와 연결하는 방법
    : @RequestMapping(method = RequestMethod.GET, produces = "application/json")
 
+### Spring MVC가 지원하는 Controller 메소드 인수 타입
+ - javax.servlet.ServletRequest
+ - javax.servlet.http.HttpServletRequest :\
+ - org.springframework.web.multipart.MultipartRequest
+ - org.springframework.web.multipart.MultipartHttpServletRequest
+ - javax.servlet.ServletResponse
+ - javax.servlet.http.HttpServletResponse :\
+ - javax.servlet.http.HttpSession :\
+ - org.springframework.web.context.request.WebRequest
+ - org.springframework.web.context.request.NativeWebRequest
+ - java.util.Locale
+ - java.io.InputStream
+ - java.io.Reader
+ - java.io.OutputStream
+ - java.io.Writer
+ - javax.security.Principal
+ - java.util.Map
+ - org.springframework.ui.Model
+ - org.springframework.ui.ModelMap
+ - org.springframework.web.multipart.MultipartFile
+ - javax.servlet.http.Part
+ - org.springframework.web.servlet.mvc.support.RedirectAttributes
+ - org.springframework.validation.Errors
+ - org.springframework.validation.BindingResult
+ - org.springframework.web.bind.support.SessionStatus
+ - org.springframework.web.util.UriComponentsBuilder
+ - org.springframework.http.HttpEntity<?>
+ - Command 또는 Form 객체
 
 
 
