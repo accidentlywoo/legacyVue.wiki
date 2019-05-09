@@ -39,6 +39,7 @@
 ### [[Python Data-Searching-Handling, Visualization]]
 ### [[Python DataScience]]
 
+### [[인공지능 및 기계학습]]
 ### [[머신러닝과 딥러닝 BASIC]]
 ### [[논문으로 짚어보는 딥러닝의 맥]]
 ### [[영상처리 Computer Vision & Graphics]]
