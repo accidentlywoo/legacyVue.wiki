@@ -33,11 +33,7 @@
 ### 2019 상반기
 ### Back To The Basic! Slow Steady
 
-### [[Python Basic, DataStructor]]
-### [[Python WebScraping]]
-### [[Python DataBase]]
-### [[Python Data-Searching-Handling, Visualization]]
-### [[Python DataScience]]
+### [[Python & Data]]
 
 ### [[인공지능 및 기계학습]]
 ### [[머신러닝과 딥러닝 BASIC]]
