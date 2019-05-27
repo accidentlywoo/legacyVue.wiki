@@ -46,3 +46,14 @@
 ### [[Spring Boot]]
 
 ### [[Google Cloud   Kubernets Engine   Container&amp;Docker]]
+
+***
+
+### 코틀린 PDF자료
+https://kkangsnote.tistory.com/53
+
+### 컴퓨터 구조
+https://likecode.tistory.com/73
+
+### 쿠베입문글 (이분 도커입문글도 보기)
+https://subicura.com/2019/05/19/kubernetes-basic-1.html
