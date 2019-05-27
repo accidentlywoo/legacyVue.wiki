@@ -57,3 +57,5 @@ https://likecode.tistory.com/73
 
 ### 쿠베입문글 (이분 도커입문글도 보기)
 https://subicura.com/2019/05/19/kubernetes-basic-1.html
+
+--- 문의 accidentlywoo@gmail.com
