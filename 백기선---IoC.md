@@ -19,6 +19,7 @@
 * -- @Repository
 * -- @Service
 * -- @Controller
+* -- @Configuration
 * 또는 직접 일일히 XML이나 자바 설정 파일에 등록
 
 ### 꺼내 쓰는 방법
