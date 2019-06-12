@@ -29,6 +29,11 @@
 ### 특징
 * 오로지 "빈"들만 의존성 주입을 해준다.
 
+### @Autowired/ @Inject를 어디에 붙일까?
+* 생성자
+* 필드
+* Setter
+
 ***
 
 ## Edwith [Spring IoC/DI 컨테이너]
