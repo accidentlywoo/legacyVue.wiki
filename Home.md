@@ -64,7 +64,7 @@ https://subicura.com/2019/05/19/kubernetes-basic-1.html
 ### [[Python 고급]]
 > Debug, Testing기법/함수형 기법/객체지향 기법/디자인 패턴/오픈소스, 형상관리
 ### [[Opensource Software Development]]
-> 
+> Git 심화
 ### [[데이터 수집/전처리(정형데이터)]]
 > 다양한 데이터 수집 방법/정형 데이터 관리 및 전처리(SQL, ORM, XML, Json)
 ### [[데이터 수집/전처리(비정형데이터)]]
