@@ -40,3 +40,10 @@ $git rebase upstream/master
 
 $git push origin master -f
 ```
+
+### branch
+* 같은 폴더인데 가상화를 한번 더 해서 사용 .git에 저장
+```
+git diff  <- 수정분
+git checkout 브랜치명 <- 파일단위로 핸들링 가능하다.
+``` 
