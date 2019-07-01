@@ -28,3 +28,15 @@
 * 리뷰와 디스커션이이 중심이되어야 오픈소스라고 할 수 있다.
 
 * Issue / Disscusion 과정
+
+### git 협업하기!
+> 충돌 방지 3단계 이해하기 'rebase' 
+
+
+```
+$git remote add upstream https://github.com/team/a.git
+$git fetch upstream master
+$git rebase upstream/master
+
+$git push origin master -f
+```
