@@ -30,4 +30,6 @@ rm : (remove)
 
 rm -r : (recursive) 순차적으로 삭제
 
-rm --help : 
+rm --help /--man
+
+ 
