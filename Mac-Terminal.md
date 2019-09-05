@@ -55,19 +55,31 @@ rmdir : 폴더삭제 : 폴더안에 파일이없어야한다.
 ## 서버 킬링 방법
 
 ➜  ohprint-batch git:(develop) ps -ef | grep tomcat
+
   501  2585     1   0  3:04PM ??         0:29.59 /Library/Java/JavaVirtualMachines/jdk1.8.0_221.jdk/Contents/Home/bin/java -Djava.util.logging.config.file=/Users/green/Library/Caches/IntelliJIdea2016.3/tomcat/Unnamed_ohprint-batch_2/conf/logging.properties -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager -Dspring.profiles.active=kor -Ddeploy=local -Dserver.type=web -Dcom.sun.management.jmxremote= -Dcom.sun.management.jmxremote.port=1099 -Dcom.sun.management.jmxremote.ssl=false -Dcom.sun.management.jmxremote.authenticate=false -Djava.rmi.server.hostname=127.0.0.1 -Djdk.tls.ephemeralDHKeySize=2048 -Djava.protocol.handler.pkgs=org.apache.catalina.webresources -Dignore.endorsed.dirs= -classpath /Users/green/Dev/servers/apache-tomcat-8.0.51/bin/bootstrap.jar:/Users/green/Dev/servers/apache-tomcat-8.0.51/bin/tomcat-juli.jar -Dcatalina.base=/Users/green/Library/Caches/IntelliJIdea2016.3/tomcat/Unnamed_ohprint-batch_2 -Dcatalina.home=/Users/green/Dev/servers/apache-tomcat-8.0.51 -Djava.io.tmpdir=/Users/green/Dev/servers/apache-tomcat-8.0.51/temp org.apache.catalina.startup.Bootstrap start
   501  3114     1   0  3:15PM ??         0:28.20 /Library/Java/JavaVirtualMachines/jdk1.8.0_221.jdk/Contents/Home/bin/java -Djava.util.logging.config.file=/Users/green/Library/Caches/IntelliJIdea2016.3/tomcat/Unnamed_ohprint-batch_3/conf/logging.properties -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager -Dspring.profiles.active=kor -Ddeploy=local -Dserver.type=web -Dcom.sun.management.jmxremote= -Dcom.sun.management.jmxremote.port=1098 -Dcom.sun.management.jmxremote.ssl=false -Dcom.sun.management.jmxremote.authenticate=false -Djava.rmi.server.hostname=127.0.0.1 -Djdk.tls.ephemeralDHKeySize=2048 -Djava.protocol.handler.pkgs=org.apache.catalina.webresources -Dignore.endorsed.dirs= -classpath /Users/green/Dev/servers/apache-tomcat-8.0.51/bin/bootstrap.jar:/Users/green/Dev/servers/apache-tomcat-8.0.51/bin/tomcat-juli.jar -Dcatalina.base=/Users/green/Library/Caches/IntelliJIdea2016.3/tomcat/Unnamed_ohprint-batch_3 -Dcatalina.home=/Users/green/Dev/servers/apache-tomcat-8.0.51 -Djava.io.tmpdir=/Users/green/Dev/servers
 /apache-tomcat-8.0.51/temp org.apache.catalina.startup.Bootstrap start
   501  3160     1   0  3:22PM ??         0:26.28 /Library/Java/JavaVirtualMachines/jdk1.8.0_221.jdk/Contents/Home/bin/java -Djava.util.logging.config.file=/Users/green/Library/Caches/IntelliJIdea2016.3/tomcat/Unnamed_ohprint-batch_3/conf/logging.properties -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager -agentlib:jdwp=transport=dt_socket,address=127.0.0.1:54613,suspend=y,server=n -Dspring.profiles.active=kor -Ddeploy=local -Dserver.type=web -Dcom.sun.management.jmxremote= -Dcom.sun.management.jmxremote.port=1097 -Dcom.sun.management.jmxremote.ssl=false -Dcom.sun.management.jmxremote.authenticate=false -Djava.rmi.server.hostname=127.0.0.1 -Djdk.tls.ephemeralDHKeySize=2048 -Djava.protocol.handler.pkgs=org.apache.catalina.webresources -Dignore.endorsed.dirs= -classpath /Users/green/Dev/servers/apache-tomcat-8.0.51/bin/bootstrap.jar:/Users/green/Dev/servers/apache-tomcat-8.0.51/bin/tomcat-juli.jar -Dcatalina.base=/Users/green/Library/Caches/IntelliJIdea2016.3/tomcat/Unnamed_ohprint-batch_3 -Dcatalina.home=/Users/green/Dev/servers/apache-tomcat-8.0.51 -Djava.io.tmpdir=/Users/green/Dev/servers/apache-tomcat-8.0.51/temp org.apache.catalina.startup.Bootstrap start
   501  3770  3740   0  3:32PM ttys001    0:00.00 grep --color=auto --exclude-dir=.bzr --exclude-dir=CVS --exclude-dir=.git --exclude-dir=.hg --exclude-dir=.svn tomcat
+
 ➜  ohprint-batch git:(develop) kill -9 2585
+
 ➜  ohprint-batch git:(develop) kill -9 3114
+
 ➜  ohprint-batch git:(develop) kill -9 3160
+
 ➜  ohprint-batch git:(develop) ps -ef | grep tomcat
+
   501  3806  3740   0  3:33PM ttys001    0:00.00 grep --color=auto --exclude-dir=.bzr --exclude-dir=CVS --exclude-dir=.git --exclude-dir=.hg --exclude-dir=.svn tomcat
-➜  ohprint-batch git:(develop) kill -9 3806        
+
+➜  ohprint-batch git:(develop) kill -9 3806 
+       
 kill: kill 3806 failed: no such process
+
 ➜  ohprint-batch git:(develop) ps -ef | grep tomcat
+
   501  3824  3740   0  3:33PM ttys001    0:00.00 grep --color=auto --exclude-dir=.bzr --exclude-dir=CVS --exclude-dir=.git --exclude-dir=.hg --exclude-dir=.svn tomcat
+
 ➜  ohprint-batch git:(develop) kill -9 3824        
+
 kill: kill 3824 failed: no such process
