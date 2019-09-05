@@ -29,15 +29,34 @@ touch : 파일만들기
 ex) touch index.html
 ex) touch js/app.js
 
-grep : ?
+grep : 다른 세션에서 실행되고 있는 프로세스도 찾을 수 있고, 명령행 전체를 옵션으로 참고할 수도 있다.
 
 ln : 링크 ?
 
 who : 현제 접속 또는 로그인중인 모든 사용자를 찾는다.
 
-ps(옵션) : 현제 실행중인 모든 프로세서 표시
+ps(옵션) : 현재 실행중인 모든 프로세서 표시
+
+ps -ax : 현재 실행중잉 모든 모든 프로세스 리스트(PID, TTY, TIME CMD) 
+
+ps -ax | grep <application name> : 구체적인 프로세스 보기
+
+ex) ps -ax | grep tomcat
+
+cf) ps -ef | grep tomcat
+
+-> 차이점 구분쓰
+
 
 kill 프로세서명 : 프로세서를 강제 종료 한다.
+
+killall -9 <process name> : 프로세스명이 일치하는 경우 : -9는 kill신호를 보내라는 뜻.
+
+옵션들 : -e : 로그 출력, -f : 명령행 전체 참조, -9 옵션을 다른 옵션과 따로 지정해야 하는 점에 주의
+
+kill -9 PID : 프로세스 ID(PID)로만 종료할 프로세스를 지정할 수 있다.
+
+ps | grep -> pgrep : 단축표현 가능.
 
 find (파일명~) : 파일명~ 찾는다.
 
