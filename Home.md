@@ -81,3 +81,5 @@ https://subicura.com/2019/05/19/kubernetes-basic-1.html
 
 ## [[Server]]
 --- 문의 accidentlywoo@gmail.com
+
+ps -ef | grep tomcat 
